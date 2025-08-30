@@ -4,6 +4,7 @@ import rclpy
 from rclpy.node import Node
 from std_msgs.msg import String
 
+
 PROJECTOR_IP = "192.168.1.20"  # Replace with your projector's IP
 PJLINK_PORT = 4352
 PJLINK_PASSWORD = ""  # Replace with your projector's password, if required
